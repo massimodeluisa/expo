@@ -5,6 +5,7 @@ Package-specific changes not released in any SDK will be added here just before 
 
 ## [Unreleased]
 
+- Updated archive, XML, CSS, and test dependencies.
 - Updated dependency tooling and shared version matching packages.
 
 ## 57.0.0 — 2026-07-08
