@@ -179,8 +179,8 @@ importers:
         specifier: ^10.9.2
         version: 10.9.2(@swc/core@1.15.18)(@types/node@22.20.1)(typescript@6.0.3)
       turbo:
-        specifier: 2.10.12
-        version: 2.10.12
+        specifier: 2.11.17
+        version: 2.11.17
       typescript:
         specifier: ^6.0.2
         version: 6.0.3
@@ -404,7 +404,7 @@ importers:
     devDependencies:
       '@types/bun':
         specifier: latest
-        version: 1.4.2
+        version: 1.5.0
       '@types/pngjs':
         specifier: ^6.0.5
         version: 6.0.5
@@ -1987,8 +1987,8 @@ importers:
         specifier: ~5.9.1
         version: 5.9.1(react-native@0.88.0-rc.4(@babel/core@7.29.7)(@types/react@19.3.0)(react@19.3.0))(react@19.3.0)
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
     devDependencies:
       '@expo/internal-scripts':
         specifier: workspace:*
@@ -2015,8 +2015,8 @@ importers:
         specifier: ~19.3.0
         version: 19.3.0
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
 
   packages/@expo/cli:
     dependencies:
@@ -2165,7 +2165,7 @@ importers:
         specifier: ^3.4.0
         version: 3.4.0
       picomatch:
-        specifier: ^4.0.4
+        specifier: ^4.0.7
         version: 4.0.7
       pretty-format:
         specifier: ^29.7.0
@@ -2186,8 +2186,8 @@ importers:
         specifier: ^0.2.0
         version: 0.2.0
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
       send:
         specifier: ^0.19.0
         version: 0.19.2
@@ -2289,8 +2289,8 @@ importers:
         specifier: ^1.20.2
         version: 1.20.6
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       '@types/send':
         specifier: ^0.17.1
         version: 0.17.6
@@ -2388,8 +2388,8 @@ importers:
         specifier: ^2.0.0
         version: 2.0.1
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
       slugify:
         specifier: ^1.3.4
         version: 1.6.8
@@ -2404,8 +2404,8 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       memfs:
         specifier: ^3.6.0
         version: 3.6.0
@@ -2440,8 +2440,8 @@ importers:
         specifier: ^13.0.0
         version: 13.0.6
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
       slugify:
         specifier: ^1.6.6
         version: 1.6.8
@@ -2462,8 +2462,8 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       '@types/xml2js':
         specifier: ~0.4.11
         version: 0.4.14
@@ -2492,8 +2492,8 @@ importers:
         specifier: ^3.8.3
         version: 3.8.3
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
 
   packages/@expo/devtools:
     dependencies:
@@ -2606,8 +2606,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
     devDependencies:
       '@expo/config':
         specifier: workspace:~
@@ -2631,8 +2631,8 @@ importers:
         specifier: ^1.2.3
         version: 1.2.3
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       expo-splash-screen:
         specifier: workspace:*
         version: link:../../expo-splash-screen
@@ -2667,8 +2667,8 @@ importers:
         specifier: ^2.1.0
         version: 2.1.0
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
     devDependencies:
       '@expo/internal-scripts':
         specifier: workspace:*
@@ -2677,8 +2677,8 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       sharp:
         specifier: ~0.34.2
         version: 0.34.2
@@ -2943,7 +2943,7 @@ importers:
         specifier: ^0.1.0
         version: 0.1.0
       picomatch:
-        specifier: ^4.0.4
+        specifier: ^4.0.7
         version: 4.0.7
       postcss:
         specifier: ^8.5.23
@@ -3196,8 +3196,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
     devDependencies:
       '@expo/internal-scripts':
         specifier: workspace:*
@@ -3209,8 +3209,8 @@ importers:
         specifier: ^4.1.5
         version: 4.1.12
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       memfs:
         specifier: ^3.6.0
         version: 3.6.0
@@ -3341,8 +3341,8 @@ importers:
   packages/@expo/sdk-compatibility:
     dependencies:
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
     devDependencies:
       '@expo/internal-scripts':
         specifier: workspace:*
@@ -3351,8 +3351,8 @@ importers:
         specifier: ^30.0.0
         version: 30.0.0
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
 
   packages/babel-preset-expo:
     dependencies:
@@ -4325,7 +4325,7 @@ importers:
         specifier: ^14.0.3
         version: 14.0.3
       diff:
-        specifier: ^5.2.0
+        specifier: ^5.2.2
         version: 5.2.2
       expo-build-properties:
         specifier: workspace:~
@@ -4386,8 +4386,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
     devDependencies:
       '@expo/internal-scripts':
         specifier: workspace:*
@@ -4396,8 +4396,8 @@ importers:
         specifier: ^22.14.0
         version: 22.20.1
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       expo:
         specifier: workspace:*
         version: link:../expo
@@ -4752,8 +4752,8 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       '@vercel/ncc':
         specifier: ^0.38.4
         version: 0.38.4
@@ -4791,8 +4791,8 @@ importers:
         specifier: ^2.0.0
         version: 2.0.1
       semver:
-        specifier: 7.7.4
-        version: 7.7.4
+        specifier: 7.8.6
+        version: 7.8.6
       terminal-link:
         specifier: ^2.1.1
         version: 2.1.1
@@ -6532,7 +6532,7 @@ importers:
         specifier: ^3.6.0
         version: 3.6.0
       picomatch:
-        specifier: ^4.0.4
+        specifier: ^4.0.7
         version: 4.0.7
       ts-node:
         specifier: ^10.9.2
@@ -6695,8 +6695,8 @@ importers:
         specifier: ^2.0.6
         version: 2.4.9
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       chalk:
         specifier: ^4.1.2
         version: 4.1.2
@@ -6713,8 +6713,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       semver:
-        specifier: 7.7.4
-        version: 7.7.4
+        specifier: 7.8.6
+        version: 7.8.6
       terminal-link:
         specifier: ^2.1.1
         version: 2.1.1
@@ -7189,8 +7189,8 @@ importers:
         specifier: ^1.1.2
         version: 1.1.2
       diff:
-        specifier: ^8.0.3
-        version: 8.0.3
+        specifier: ^8.0.4
+        version: 8.0.4
       folder-hash:
         specifier: ^4.0.4
         version: 4.1.2
@@ -7249,8 +7249,8 @@ importers:
         specifier: ^2.0.0
         version: 2.0.0
       semver:
-        specifier: ^7.7.4
-        version: 7.7.4
+        specifier: ^7.8.6
+        version: 7.8.6
       strip-ansi:
         specifier: ^6.0.0
         version: 6.0.1
@@ -7289,8 +7289,8 @@ importers:
         specifier: ^22.14.0
         version: 22.20.1
       '@types/semver':
-        specifier: ^7.7.1
-        version: 7.7.1
+        specifier: ^7.8.0
+        version: 7.8.0
       eslint:
         specifier: ^9.39.4
         version: 9.39.4(jiti@2.7.0)
@@ -10218,33 +10218,33 @@ packages:
   '@tsconfig/node16@1.0.4':
     resolution: {integrity: sha512-vxhUy4J8lyeyinH7Azl1pdd43GJhZH/tP2weN8TntQblOY+A0XbT8DJk1/oCPuOOyg/Ja757rG0CgHcWC8OfMA==}
 
-  '@turbo/darwin-64@2.10.12':
-    resolution: {integrity: sha512-9nKgKoF6ZOUsM+or0OtNf+TTJSfGvDNP7ZFv/ZGWVwOSCkumyctQiTeHwB4UNljHTnC41AqylgbunLDHoccNrA==}
+  '@turbo/darwin-64@2.11.17':
+    resolution: {integrity: sha512-MpAFeWLH3DSXtT/N47Ix8LceqMuFXiPc9PBkRSu7vcx+0rUcQwzWP0SOfhxeceKxcoyT15H4LTxKb8JCwtrE8Q==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.10.12':
-    resolution: {integrity: sha512-H4Elb1jqTZVeIC9bbcNwjSzemZ6RegoTOVHeuV5Osirt2Z8UguTyisMEkvZjPVZgMeN9J4ERZBFad40tFnkb7w==}
+  '@turbo/darwin-arm64@2.11.17':
+    resolution: {integrity: sha512-vlLEfRblrxKhhe+V2GjogzaLK0r1KmHljcnll+ZPtfJ8Ywt9RANhey1i7P6wFgxU30My0MBW2Ud+aYiyXe0Gig==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.10.12':
-    resolution: {integrity: sha512-lr7KIotukvjZwEXiFSYAeOH3BWzjFVBbSzTbv0fuGFsNukYyH0+g1hB5ecqnJkgkYU+KHEMG1edOhnjiKON1wQ==}
+  '@turbo/linux-64@2.11.17':
+    resolution: {integrity: sha512-5mMPoTqd0t/ysG/C8MwVzGtYvEd6D5X7TfUfLho7sgHwVkpo4qZCuK2xvkpA03dr54yVSDS0PDqdiR8eDylEaA==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.10.12':
-    resolution: {integrity: sha512-f0pZDTtvzB5SuNwuXBaKbZHUCMCukgc8nMlHEuvLmj91Fzec+MEbr3cAvGNor5htEDqZnO6Lxt9N/GPI/77oGA==}
+  '@turbo/linux-arm64@2.11.17':
+    resolution: {integrity: sha512-Zn6KWvQHJXdhionK/dshA7AQSdu6x/vwpG2COXWJo6za3b93bHVYJnHilKbGtTuom+X1qMtmyySC2iLnKtW/Lw==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.10.12':
-    resolution: {integrity: sha512-SDOueJRjS/QcykWf2KCRtTLmIl5YMKsLbXkXQGhDwcTXvKXZiS5ih5lBl/gkwZIpYFjqA/rAlfMzlAFcVHNe0g==}
+  '@turbo/windows-64@2.11.17':
+    resolution: {integrity: sha512-KMDGd+pWezbzjY8u7ThpDTUdAjMq0joj+SlfjgFCiMTf0vuQgvFE1YEd4vQydeHWYao7MZrvYIf2fJMrkA9IUw==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.10.12':
-    resolution: {integrity: sha512-0i0mVUa4kKk+/B3RwEwPMf9CB+T7ul56hn5FFHNA4VUNTOoLBEd6aNf3FaKfCatDNZ6cicCEf6if9QUTVyzzcA==}
+  '@turbo/windows-arm64@2.11.17':
+    resolution: {integrity: sha512-5/uqWt1QcGV9uMcIhAwVmr3iN4KiQNV6a16+MgXjl77Qqcg+guwerDfwvWoJ6vqEIz3oY6srD+NLbUWSNcGScQ==}
     cpu: [arm64]
     os: [win32]
 
@@ -10281,8 +10281,8 @@ packages:
   '@types/braces@3.0.5':
     resolution: {integrity: sha512-SQFof9H+LXeWNz8wDe7oN5zu7ket0qwMu5vZubW4GCJ8Kkeh6nBWUz87+KTz/G3Kqsrp0j/W253XJb3KMEeg3w==}
 
-  '@types/bun@1.4.2':
-    resolution: {integrity: sha512-GimotNn7+ZV0uVArItBbriZsR1oNf0+WTzPkdcFrzShI7k2norL0uzEaJT8T33dWr7O/c9ZDuAFQrctKCi72oQ==}
+  '@types/bun@1.5.0':
+    resolution: {integrity: sha512-0M9ZFP/obsQnRCvch2JAtu4i4NOCs3Joij6C/vIeAnAql2Af90NZbgrFIOY/5KCZPQ0ModYyEfF6iCD95zsawQ==}
 
   '@types/cacheable-request@6.0.3':
     resolution: {integrity: sha512-IQ3EbTzGxIigb1I3qPZc1rWJnH0BmSKv5QYTalEwweFvyBDLSAe24zP0le/hyi7ecGfZVlIVAg4BZqb8WBwKqw==}
@@ -10540,8 +10540,8 @@ packages:
   '@types/rtl-detect@1.0.3':
     resolution: {integrity: sha512-qpstuHivwg/HoXxRrBo5/r/OVx5M2SkqJpVu2haasdLctt+jMGHWjqdbI0LL7Rk2wRmN/UHdHK4JZg9RUMcvKA==}
 
-  '@types/semver@7.7.1':
-    resolution: {integrity: sha512-FmgJfu+MOcQ370SD0ev7EI8TlCAfKYU+B4m5T3yXc1CiRN94g/SZPtsCkk506aUDtlMnFZvasDwHHUcZUEaYuA==}
+  '@types/semver@7.8.0':
+    resolution: {integrity: sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ==}
 
   '@types/send@0.17.6':
     resolution: {integrity: sha512-Uqt8rPBE8SY0RK8JB1EzVOIZ32uqy8HwdxCnoCOsYrvnswqmFZ/k+9Ikidlk/ImhsdvBsloHbAlewb2IEBV/Og==}
@@ -11268,8 +11268,8 @@ packages:
   buffer@5.7.1:
     resolution: {integrity: sha512-EHcyIPBQ4BSGlvjB16k5KgAJ27CIsHY/2JBmCRReo48y9rQ3MaUzWX3KVlBa4U7MyX02HdVj0K7C3WaB3ju7FQ==}
 
-  bun-types@1.4.2:
-    resolution: {integrity: sha512-bxV1FgK7yBIzjRe5zBozIM4Bem11ZJcCXSrjWRG3YWLt8yFDePu4cLjpebO8OvPeIE9trbyPF4fuj3Cia4Fj3w==}
+  bun-types@1.5.0:
+    resolution: {integrity: sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w==}
 
   bytes@3.1.2:
     resolution: {integrity: sha512-/Nf7TyzTx6S3yRJObOAV7956r8cr2+Oj8AC5dt8wSP3BQAoeX58NoHyCU8P8zGkNXStjTSi6fzO6F0pBdcYbEg==}
@@ -11812,8 +11812,8 @@ packages:
     resolution: {integrity: sha512-vtcDfH3TOjP8UekytvnHH1o1P4FcUdt4eQ1Y+Abap1tk/OB2MWQvcwS2ClCd1zuIhc3JKOx6p3kod8Vfys3E+A==}
     engines: {node: '>=0.3.1'}
 
-  diff@8.0.3:
-    resolution: {integrity: sha512-qejHi7bcSD4hQAZE0tNAawRK1ZtafHDmMTMkrrIGgSLl7hTnQHmKCeB45xAcbfTqK2zowkM3j3bHt/4b/ARbYQ==}
+  diff@8.0.4:
+    resolution: {integrity: sha512-DPi0FmjiSU5EvQV0++GFDOJ9ASQUVFh5kD+OzOnYdi7n3Wpm9hWWGfB/O2blfHcMVTL5WkQXSnRiK9makhrcnw==}
     engines: {node: '>=0.3.1'}
 
   dlv@1.1.3:
@@ -15055,6 +15055,11 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
+    engines: {node: '>=10'}
+    hasBin: true
+
   send@0.19.2:
     resolution: {integrity: sha512-VMbMxbDeehAxpOtWJXlcUS5E8iXh6QmN+BkRX1GARS3wRaXEEgzCcB10gTQazO42tpNIya8xIyNx8fll1OFPrg==}
     engines: {node: '>= 0.8.0'}
@@ -15635,8 +15640,8 @@ packages:
     engines: {node: '>=18.0.0'}
     hasBin: true
 
-  turbo@2.10.12:
-    resolution: {integrity: sha512-AswgMPnpOoaVZHrrSBejETzEbuIA69OVGwfkHwfrY0A23VjWXBANzgq9+OymWOHAIArB7D1+1z498WY8fGg1Jw==}
+  turbo@2.11.17:
+    resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
     hasBin: true
 
   tw-animate-css@1.4.0:
@@ -19347,22 +19352,22 @@ snapshots:
 
   '@tsconfig/node16@1.0.4': {}
 
-  '@turbo/darwin-64@2.10.12':
+  '@turbo/darwin-64@2.11.17':
     optional: true
 
-  '@turbo/darwin-arm64@2.10.12':
+  '@turbo/darwin-arm64@2.11.17':
     optional: true
 
-  '@turbo/linux-64@2.10.12':
+  '@turbo/linux-64@2.11.17':
     optional: true
 
-  '@turbo/linux-arm64@2.10.12':
+  '@turbo/linux-arm64@2.11.17':
     optional: true
 
-  '@turbo/windows-64@2.10.12':
+  '@turbo/windows-64@2.11.17':
     optional: true
 
-  '@turbo/windows-arm64@2.10.12':
+  '@turbo/windows-arm64@2.11.17':
     optional: true
 
   '@tybys/wasm-util@0.10.4':
@@ -19410,9 +19415,9 @@ snapshots:
 
   '@types/braces@3.0.5': {}
 
-  '@types/bun@1.4.2':
+  '@types/bun@1.5.0':
     dependencies:
-      bun-types: 1.4.2
+      bun-types: 1.5.0
 
   '@types/cacheable-request@6.0.3':
     dependencies:
@@ -19694,7 +19699,7 @@ snapshots:
 
   '@types/rtl-detect@1.0.3': {}
 
-  '@types/semver@7.7.1': {}
+  '@types/semver@7.8.0': {}
 
   '@types/send@0.17.6':
     dependencies:
@@ -20500,9 +20505,10 @@ snapshots:
       base64-js: 1.5.1
       ieee754: 1.2.1
 
-  bun-types@1.4.2:
+  bun-types@1.5.0:
     dependencies:
       '@types/node': 22.20.1
+      undici-types: 6.21.0
 
   bytes@3.1.2: {}
 
@@ -20992,7 +20998,7 @@ snapshots:
 
   diff@5.2.2: {}
 
-  diff@8.0.3: {}
+  diff@8.0.4: {}
 
   dlv@1.1.3: {}
 
@@ -23747,7 +23753,7 @@ snapshots:
     dependencies:
       hosted-git-info: 7.0.2
       proc-log: 4.2.0
-      semver: 7.7.4
+      semver: 7.8.6
       validate-npm-package-name: 5.0.1
 
   npm-packlist@5.1.3:
@@ -24909,6 +24915,8 @@ snapshots:
 
   semver@7.8.5: {}
 
+  semver@7.8.6: {}
+
   send@0.19.2:
     dependencies:
       debug: 2.6.9
@@ -25542,14 +25550,14 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  turbo@2.10.12:
+  turbo@2.11.17:
     optionalDependencies:
-      '@turbo/darwin-64': 2.10.12
-      '@turbo/darwin-arm64': 2.10.12
-      '@turbo/linux-64': 2.10.12
-      '@turbo/linux-arm64': 2.10.12
-      '@turbo/windows-64': 2.10.12
-      '@turbo/windows-arm64': 2.10.12
+      '@turbo/darwin-64': 2.11.17
+      '@turbo/darwin-arm64': 2.11.17
+      '@turbo/linux-64': 2.11.17
+      '@turbo/linux-arm64': 2.11.17
+      '@turbo/windows-64': 2.11.17
+      '@turbo/windows-arm64': 2.11.17
 
   tw-animate-css@1.4.0: {}
 
