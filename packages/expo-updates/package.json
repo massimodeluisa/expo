@@ -95,7 +95,7 @@
     "express": "^5.1.0",
     "form-data": "^4.0.4",
     "memfs": "^3.6.0",
-    "picomatch": "^4.0.4",
+    "picomatch": "^4.0.7",
     "ts-node": "^10.9.2",
     "xstate": "^4.37.2"
   },

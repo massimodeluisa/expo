@@ -98,16 +98,16 @@
     "debug": "^4.3.5",
     "getenv": "^2.0.0",
     "glob": "^13.0.0",
-    "semver": "^7.7.4",
-    "slugify": "^1.6.6",
+    "semver": "^7.8.6",
+    "slugify": "^1.6.9",
     "xcode": "^3.0.1",
-    "xml2js": "0.6.0"
+    "xml2js": "0.6.2"
   },
   "devDependencies": {
     "@expo/internal-scripts": "workspace:*",
     "@types/debug": "^4.1.5",
     "@types/getenv": "^1.0.3",
-    "@types/semver": "^7.7.1",
+    "@types/semver": "^7.8.0",
     "@types/xml2js": "~0.4.11",
     "memfs": "^3.6.0"
   }

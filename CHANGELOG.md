@@ -3,6 +3,11 @@
 This is the log of notable changes to the Expo client that are developer-facing.
 Package-specific changes not released in any SDK will be added here just before the release. Until then, you can find them in changelogs of the individual packages (see [packages](./packages) directory).
 
+## [Unreleased]
+
+- Updated archive, XML, CSS, and test dependencies.
+- Updated dependency tooling and shared version matching packages.
+
 ## 57.0.0 — 2026-07-08
 
 ### 🛠 Breaking changes
